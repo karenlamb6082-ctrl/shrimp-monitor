@@ -1,0 +1,25 @@
+﻿{
+    "cache":  {
+                  "cached":  153000,
+                  "hit":  90
+              },
+    "timestamp":  "2026-03-15 19:41:25",
+    "processes":  {
+                      "count":  70,
+                      "pinchtab":  "Running"
+                  },
+    "heartbeat":  {
+                      "nextCheck":  "22:00 (Daily Summary)",
+                      "status":  "Normal"
+                  },
+    "model":  "Claude Opus 4-6",
+    "context":  {
+                    "used":  153000,
+                    "percentage":  76,
+                    "total":  200000
+                },
+    "tokens":  {
+                   "input":  153,
+                   "output":  0
+               }
+}
